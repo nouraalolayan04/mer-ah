@@ -4,3 +4,5 @@ python-dotenv
 requests
 Pillow
 faiss-cpu
+sentence-transformers
+torch
