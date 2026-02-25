@@ -6,3 +6,5 @@ Pillow
 faiss-cpu
 sentence-transformers
 torch
+fastapi
+uvicorn[standard]
